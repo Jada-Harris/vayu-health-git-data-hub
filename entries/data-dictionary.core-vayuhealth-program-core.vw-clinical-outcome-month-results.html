@@ -22,7 +22,7 @@
       </nav>
     
       
-      <p class="last-updated">Last Updated: <time datetime="2026-11-28T05:47:00Z" title="When this website was generated. This is not the effective date of a definition.">November 28, 2026</time></p>
+      <p class="last-updated">Last Updated: <time datetime="2026-11-28T22:48:35Z" title="When this website was generated. This is not the effective date of a definition.">November 28, 2026</time></p>
     
     </div>
   </header>
@@ -37,7 +37,7 @@
       </p>
     </section>
     
-    <div class="detail-row"><h2>Business definition</h2><p>Tableau MoM <strong>freeze</strong> view. One published row per <code>reporting_month</code> × <code>outcome_family</code> (<code>A1C</code>, <code>PHQ9</code>, <code>DDS</code>, <code>GAD7</code>, <code>PAM</code>) with stored avg / median / STD, improvement rates, A1c control bands, and PAM level / score-increase metrics from the cumulative book at freeze time (eligible = <code>VW_Member_Month</code> <code>active_during_month = Yes</code>). Prior months are not recomputed. Member-grain audit: <code>MART_Clinical_Outcome_Month_Member</code> (PHI — not for Tableau). Apply after ECM: <code>python/apply_clinical_outcome_month_freeze_sql_models.py --reporting-month YYYY-MM</code>. Spec: <code>docs/clinical_outcomes_reporting_month_snapshot_spec.md</code>.</p></div>
+    <div class="detail-row"><h2>Business definition</h2><p>Tableau MoM <strong>freeze</strong> view. One published row per <code>reporting_month</code> × <code>outcome_family</code> (<code>A1C</code>, <code>PHQ9</code>, <code>DDS</code>, <code>GAD7</code>, <code>PAM</code>) with stored avg / median / STD, improvement rates, A1c control bands, and PAM level / score-increase metrics from the cumulative book at freeze time (eligible = <code>VW_Member_Month</code> <code>active_during_month = Yes</code>). Prior months are not recomputed. Member-grain audit: <code>MART_Clinical_Outcome_Month_Member</code> (PHI — not for Tableau). Apply after ECM with the clinical outcome month-freeze apply step for the reporting month (see the pipeline runbook). Spec: <code>docs/clinical_outcomes_reporting_month_snapshot_spec.md</code>.</p></div>
     <div class="detail-row terms"><h2>Terms used on this page</h2><ul><li><strong>A1c</strong>: A blood test that shows a person&#x27;s average blood sugar over about the last three months. Also written HbA1c. Higher numbers mean less controlled diabetes.</li><li><strong>DDS</strong>: Diabetes Distress Scale: a short survey about how stressful living with diabetes feels.</li><li><strong>ECM</strong>: Enhanced Care Management: the Medi-Cal (CalAIM) benefit that pays Vayu to coordinate care for members with complex needs.</li><li><strong>PAM</strong>: Patient Activation Measure: a 13-question survey (scored 0 to 100, levels 1 to 4) about how ready a person is to manage their own health.</li><li><strong>PHI</strong>: Protected health information: anything that identifies a person together with their health or care, such as a CIN, name, date of birth, or diagnosis.</li><li><strong>Tableau</strong>: The dashboard tool Vayu uses for program reporting.</li></ul><p><a href="../glossary.html">Full glossary</a></p></div>
     <details class="technical-details">
       <summary>Technical details (for analysts)</summary>
@@ -51,7 +51,7 @@
       <p class="footer-brand">Vayu Health Git Data Hub</p>
       
     <p class="banner">
-      Website built <time datetime="2026-11-28T05:47:00Z">28 Nov 2026, 05:47 UTC</time>.
+      Website built <time datetime="2026-11-28T22:48:35Z">28 Nov 2026, 22:48 UTC</time>.
       This is when the site was generated. It is not the effective date of a definition.
       An effective date is shown on an entry only when the source document states one.
     </p>

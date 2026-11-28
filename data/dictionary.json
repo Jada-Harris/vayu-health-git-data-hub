@@ -1,7 +1,7 @@
 {
   "meta": {
-    "built_at": "2026-11-28T05:47:00Z",
-    "built_at_display": "28 Nov 2026, 05:47 UTC",
+    "built_at": "2026-11-28T22:48:35Z",
+    "built_at_display": "28 Nov 2026, 22:48 UTC",
     "built_at_date": "November 28, 2026",
     "published_entries": 677,
     "source_file_count": 10
@@ -3136,13 +3136,13 @@
       "review_notes": [],
       "also_documented_in": [
         {
-          "entry_id": "metric-definitions.confirmed-glycemic-pathway-member-month.mart-member-pathway-monthly",
-          "name": "MART_Member_Pathway_Monthly",
+          "entry_id": "metric-definitions.confirmed-glycemic-pathway-member-month.stg-member-pathway-monthly",
+          "name": "STG_Member_Pathway_Monthly",
           "source_file": "docs/metric_definitions.md"
         },
         {
-          "entry_id": "metric-definitions.confirmed-glycemic-pathway-member-month.core-member-pathway-monthly",
-          "name": "CORE_Member_Pathway_Monthly",
+          "entry_id": "metric-definitions.confirmed-glycemic-pathway-member-month.mart-member-pathway-monthly",
+          "name": "MART_Member_Pathway_Monthly",
           "source_file": "docs/metric_definitions.md"
         },
         {
@@ -3151,8 +3151,8 @@
           "source_file": "docs/metric_definitions.md"
         },
         {
-          "entry_id": "metric-definitions.confirmed-glycemic-pathway-member-month.stg-member-pathway-monthly",
-          "name": "STG_Member_Pathway_Monthly",
+          "entry_id": "metric-definitions.confirmed-glycemic-pathway-member-month.core-member-pathway-monthly",
+          "name": "CORE_Member_Pathway_Monthly",
           "source_file": "docs/metric_definitions.md"
         }
       ],
@@ -3219,8 +3219,8 @@
       "topic": "VW_Clinical_Outcome_Month_Results",
       "entry_type": "object",
       "entry_type_label": "Object",
-      "definition": "Tableau MoM **freeze** view. One published row per `reporting_month` × `outcome_family` (`A1C`, `PHQ9`, `DDS`, `GAD7`, `PAM`) with stored avg / median / STD, improvement rates, A1c control bands, and PAM level / score-increase metrics from the cumulative book at freeze time (eligible = `VW_Member_Month` `active_during_month = Yes`). Prior months are not recomputed. Member-grain audit: `MART_Clinical_Outcome_Month_Member` (PHI — not for Tableau). Apply after ECM: `python/apply_clinical_outcome_month_freeze_sql_models.py --reporting-month YYYY-MM`. Spec: `docs/clinical_outcomes_reporting_month_snapshot_spec.md`.",
-      "definition_html": "<p>Tableau MoM <strong>freeze</strong> view. One published row per <code>reporting_month</code> × <code>outcome_family</code> (<code>A1C</code>, <code>PHQ9</code>, <code>DDS</code>, <code>GAD7</code>, <code>PAM</code>) with stored avg / median / STD, improvement rates, A1c control bands, and PAM level / score-increase metrics from the cumulative book at freeze time (eligible = <code>VW_Member_Month</code> <code>active_during_month = Yes</code>). Prior months are not recomputed. Member-grain audit: <code>MART_Clinical_Outcome_Month_Member</code> (PHI — not for Tableau). Apply after ECM: <code>python/apply_clinical_outcome_month_freeze_sql_models.py --reporting-month YYYY-MM</code>. Spec: <code>docs/clinical_outcomes_reporting_month_snapshot_spec.md</code>.</p>",
+      "definition": "Tableau MoM **freeze** view. One published row per `reporting_month` × `outcome_family` (`A1C`, `PHQ9`, `DDS`, `GAD7`, `PAM`) with stored avg / median / STD, improvement rates, A1c control bands, and PAM level / score-increase metrics from the cumulative book at freeze time (eligible = `VW_Member_Month` `active_during_month = Yes`). Prior months are not recomputed. Member-grain audit: `MART_Clinical_Outcome_Month_Member` (PHI — not for Tableau). Apply after ECM with the clinical outcome month-freeze apply step for the reporting month (see the pipeline runbook). Spec: `docs/clinical_outcomes_reporting_month_snapshot_spec.md`.",
+      "definition_html": "<p>Tableau MoM <strong>freeze</strong> view. One published row per <code>reporting_month</code> × <code>outcome_family</code> (<code>A1C</code>, <code>PHQ9</code>, <code>DDS</code>, <code>GAD7</code>, <code>PAM</code>) with stored avg / median / STD, improvement rates, A1c control bands, and PAM level / score-increase metrics from the cumulative book at freeze time (eligible = <code>VW_Member_Month</code> <code>active_during_month = Yes</code>). Prior months are not recomputed. Member-grain audit: <code>MART_Clinical_Outcome_Month_Member</code> (PHI — not for Tableau). Apply after ECM with the clinical outcome month-freeze apply step for the reporting month (see the pipeline runbook). Spec: <code>docs/clinical_outcomes_reporting_month_snapshot_spec.md</code>.</p>",
       "formula": "",
       "numerator": "",
       "denominator": "",
@@ -3231,7 +3231,7 @@
       "source_object": "",
       "tableau": "",
       "summary": "",
-      "plain_definition": "Tableau MoM freeze view. One published row per reporting_month × outcome_family (A1C, PHQ9, DDS, GAD7, PAM) with stored avg / median / STD, improvement rates, A1c control bands, and PAM level / score-increase metrics from the cumulative book at freeze time (eligible = VW_Member_Month active_during_month = Yes). Prior months are not recomputed. Member-grain audit: MART_Clinical_Outcome_Month_Member (PHI — not for Tableau). Apply after ECM: python/apply_clinical_outcome_month_freeze_sql_models.py --reporting-month YYYY-MM. Spec: docs/clinical_outcomes_reporting_month_snapshot_spec.md.",
+      "plain_definition": "Tableau MoM freeze view. One published row per reporting_month × outcome_family (A1C, PHQ9, DDS, GAD7, PAM) with stored avg / median / STD, improvement rates, A1c control bands, and PAM level / score-increase metrics from the cumulative book at freeze time (eligible = VW_Member_Month active_during_month = Yes). Prior months are not recomputed. Member-grain audit: MART_Clinical_Outcome_Month_Member (PHI — not for Tableau). Apply after ECM with the clinical outcome month-freeze apply step for the reporting month (see the pipeline runbook). Spec: docs/clinical_outcomes_reporting_month_snapshot_spec.md.",
       "subject_area": "Clinical outcomes",
       "audience": "technical",
       "technical_notes": "",
@@ -3254,7 +3254,7 @@
         "effective_date"
       ],
       "provenance": "documented",
-      "search_text": "VW_Clinical_Outcome_Month_Results\nCore (VayuHealth_Program_CORE)\nVW_Clinical_Outcome_Month_Results\nObject\nTableau MoM **freeze** view. One published row per `reporting_month` × `outcome_family` (`A1C`, `PHQ9`, `DDS`, `GAD7`, `PAM`) with stored avg / median / STD, improvement rates, A1c control bands, and PAM level / score-increase metrics from the cumulative book at freeze time (eligible = `VW_Member_Month` `active_during_month = Yes`). Prior months are not recomputed. Member-grain audit: `MART_Clinical_Outcome_Month_Member` (PHI — not for Tableau). Apply after ECM: `python/apply_clinical_outcome_month_freeze_sql_models.py --reporting-month YYYY-MM`. Spec: `docs/clinical_outcomes_reporting_month_snapshot_spec.md`.\ndocs/data_dictionary.md\nVW_Clinical_Outcome_Month_Results"
+      "search_text": "VW_Clinical_Outcome_Month_Results\nCore (VayuHealth_Program_CORE)\nVW_Clinical_Outcome_Month_Results\nObject\nTableau MoM **freeze** view. One published row per `reporting_month` × `outcome_family` (`A1C`, `PHQ9`, `DDS`, `GAD7`, `PAM`) with stored avg / median / STD, improvement rates, A1c control bands, and PAM level / score-increase metrics from the cumulative book at freeze time (eligible = `VW_Member_Month` `active_during_month = Yes`). Prior months are not recomputed. Member-grain audit: `MART_Clinical_Outcome_Month_Member` (PHI — not for Tableau). Apply after ECM with the clinical outcome month-freeze apply step for the reporting month (see the pipeline runbook). Spec: `docs/clinical_outcomes_reporting_month_snapshot_spec.md`.\ndocs/data_dictionary.md\nVW_Clinical_Outcome_Month_Results"
     },
     {
       "entry_id": "data-dictionary.core-vayuhealth-program-core.vw-clinical-outcome-mom-archived",
@@ -3263,8 +3263,8 @@
       "topic": "VW_Clinical_Outcome_MoM (archived)",
       "entry_type": "object",
       "entry_type_label": "Object",
-      "definition": "Former reconstructed member×month as-of view. SQL moved to `archive/sql/reporting/15_vw_clinical_outcome_mom.sql`. Freeze apply drops the PROD view if still present. Do not use for founder MoM run charts.",
-      "definition_html": "<p>Former reconstructed member×month as-of view. SQL moved to <code>archive/sql/reporting/15_vw_clinical_outcome_mom.sql</code>. Freeze apply drops the PROD view if still present. Do not use for founder MoM run charts.</p>",
+      "definition": "Former reconstructed member×month as-of view. Its SQL is kept in the repository archive. Freeze apply drops the PROD view if still present. Do not use for founder MoM run charts.",
+      "definition_html": "<p>Former reconstructed member×month as-of view. Its SQL is kept in the repository archive. Freeze apply drops the PROD view if still present. Do not use for founder MoM run charts.</p>",
       "formula": "",
       "numerator": "",
       "denominator": "",
@@ -3275,7 +3275,7 @@
       "source_object": "",
       "tableau": "",
       "summary": "",
-      "plain_definition": "Former reconstructed member×month as-of view. SQL moved to archive/sql/reporting/15_vw_clinical_outcome_mom.sql. Freeze apply drops the PROD view if still present. Do not use for founder MoM run charts.",
+      "plain_definition": "Former reconstructed member×month as-of view. Its SQL is kept in the repository archive. Freeze apply drops the PROD view if still present. Do not use for founder MoM run charts.",
       "subject_area": "Clinical outcomes",
       "audience": "technical",
       "technical_notes": "",
@@ -3298,7 +3298,7 @@
         "effective_date"
       ],
       "provenance": "documented",
-      "search_text": "VW_Clinical_Outcome_MoM (archived)\nCore (VayuHealth_Program_CORE)\nVW_Clinical_Outcome_MoM (archived)\nObject\nFormer reconstructed member×month as-of view. SQL moved to `archive/sql/reporting/15_vw_clinical_outcome_mom.sql`. Freeze apply drops the PROD view if still present. Do not use for founder MoM run charts.\ndocs/data_dictionary.md\nVW_Clinical_Outcome_MoM (archived)"
+      "search_text": "VW_Clinical_Outcome_MoM (archived)\nCore (VayuHealth_Program_CORE)\nVW_Clinical_Outcome_MoM (archived)\nObject\nFormer reconstructed member×month as-of view. Its SQL is kept in the repository archive. Freeze apply drops the PROD view if still present. Do not use for founder MoM run charts.\ndocs/data_dictionary.md\nVW_Clinical_Outcome_MoM (archived)"
     },
     {
       "entry_id": "data-dictionary.core-vayuhealth-program-core.core-member-phase-metrics",
@@ -12983,7 +12983,7 @@
       "period": "",
       "source_object": "",
       "tableau": "",
-      "summary": "",
+      "summary": "Each enrolled member's PAM result from before enrollment is compared with their latest PAM taken at least 180 days after enrollment, the same way the A1c outcome charts work. A member with no later PAM keeps their baseline result on the charts and is left out of the average score change.",
       "plain_definition": "Separate from Trend pairing. Source: Flourish assessments, all survey series pooled per CIN. Baseline: closest valid completion before ECM enrollment start. Most recent: latest valid completion on/after day 180 and within the enrollment episode (MoM view also caps at month end). Distribution charts / run charts: use distribution_pam_level / distribution_pam_score = most recent if present, else baseline carryforward. Avg score increase on these views: only where has_post_180_day_pam (do not treat carryforward rows as zero change). Tableau sources: VW_PAM_Enrollment_Outcomes, VW_PAM_MoM_Run_Chart.",
       "subject_area": "Clinical outcomes",
       "audience": "business",
@@ -13013,7 +13013,7 @@
         "effective_date"
       ],
       "provenance": "documented",
-      "search_text": "Flourish enrollment / MoM distribution (A1c-style)\nFlourish PAM\nFlourish enrollment / MoM distribution (A1c-style)\nMetric\nSeparate from Trend pairing. Source: Flourish assessments, all survey series pooled per CIN.\nBaseline: closest valid completion **before** ECM enrollment start.\nMost recent: latest valid completion **on/after day 180** and within the enrollment episode (MoM view also caps at month end).\nDistribution charts / run charts: use `distribution_pam_level` / `distribution_pam_score` = most recent if present, else baseline carryforward.\nAvg score increase on these views: only where `has_post_180_day_pam` (do not treat carryforward rows as zero change).\nTableau sources: `VW_PAM_Enrollment_Outcomes`, `VW_PAM_MoM_Run_Chart`.\ndocs/metric_definitions.md\nFlourish enrollment / MoM distribution (A1c-style)"
+      "search_text": "Flourish enrollment / MoM distribution (A1c-style)\nEach enrolled member's PAM result from before enrollment is compared with their latest PAM taken at least 180 days after enrollment, the same way the A1c outcome charts work. A member with no later PAM keeps their baseline result on the charts and is left out of the average score change.\nFlourish PAM\nFlourish enrollment / MoM distribution (A1c-style)\nMetric\nSeparate from Trend pairing. Source: Flourish assessments, all survey series pooled per CIN.\nBaseline: closest valid completion **before** ECM enrollment start.\nMost recent: latest valid completion **on/after day 180** and within the enrollment episode (MoM view also caps at month end).\nDistribution charts / run charts: use `distribution_pam_level` / `distribution_pam_score` = most recent if present, else baseline carryforward.\nAvg score increase on these views: only where `has_post_180_day_pam` (do not treat carryforward rows as zero change).\nTableau sources: `VW_PAM_Enrollment_Outcomes`, `VW_PAM_MoM_Run_Chart`.\ndocs/metric_definitions.md\nFlourish enrollment / MoM distribution (A1c-style)"
     },
     {
       "entry_id": "member-month-kpis.overview",

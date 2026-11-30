@@ -1,8 +1,8 @@
 {
   "meta": {
-    "built_at": "2026-11-29T01:46:48Z",
-    "built_at_display": "29 Nov 2026, 01:46 UTC",
-    "built_at_date": "November 29, 2026",
+    "built_at": "2026-11-30T06:23:59Z",
+    "built_at_display": "30 Nov 2026, 06:23 UTC",
+    "built_at_date": "November 30, 2026",
     "published_entries": 677,
     "source_file_count": 10
   },
@@ -3146,13 +3146,13 @@
           "source_file": "docs/metric_definitions.md"
         },
         {
-          "entry_id": "metric-definitions.confirmed-glycemic-pathway-member-month.vw-member-pathway-month",
-          "name": "VW_Member_Pathway_Month",
+          "entry_id": "metric-definitions.confirmed-glycemic-pathway-member-month.mart-member-pathway-monthly",
+          "name": "MART_Member_Pathway_Monthly",
           "source_file": "docs/metric_definitions.md"
         },
         {
-          "entry_id": "metric-definitions.confirmed-glycemic-pathway-member-month.mart-member-pathway-monthly",
-          "name": "MART_Member_Pathway_Monthly",
+          "entry_id": "metric-definitions.confirmed-glycemic-pathway-member-month.vw-member-pathway-month",
+          "name": "VW_Member_Pathway_Month",
           "source_file": "docs/metric_definitions.md"
         }
       ],
@@ -7548,8 +7548,8 @@
       "topic": "Overview",
       "entry_type": "reference",
       "entry_type_label": "Reference",
-      "definition": "These rules match the cleaned cumulative members master script and the CORE SQL in this repo.\nAs-of date for Pathway and phases: last day of the latest loaded reporting month (BigQuery). The Colab cumulative script uses the script run date for the pathway window.\nEnrollment grain: `(member_cin, ecm_enrollment_start_date)`. Measurements for a CIN are available to **each** of that CIN's enrollment episodes; selection uses that episode's start date.",
-      "definition_html": "<p>These rules match the cleaned cumulative members master script and the CORE SQL in this repo.</p>\n<p>As-of date for Pathway and phases: last day of the latest loaded reporting month (BigQuery). The Colab cumulative script uses the script run date for the pathway window.</p>\n<p>Enrollment grain: <code>(member_cin, ecm_enrollment_start_date)</code>. Measurements for a CIN are available to <strong>each</strong> of that CIN&#x27;s enrollment episodes; selection uses that episode&#x27;s start date.</p>",
+      "definition": "These rules match the cleaned cumulative members master script and the CORE SQL in this repo.\nAs-of date for Pathway and phases: last day of the latest loaded reporting month (BigQuery). The Colab cumulative script uses the last day of its `REPORTING_MONTH` for the pathway window (readings dated from 60 days before that date through that date, the same window as the SQL), not the date it is run.\nEnrollment grain: `(member_cin, ecm_enrollment_start_date)`. Measurements for a CIN are available to **each** of that CIN's enrollment episodes; selection uses that episode's start date.",
+      "definition_html": "<p>These rules match the cleaned cumulative members master script and the CORE SQL in this repo.</p>\n<p>As-of date for Pathway and phases: last day of the latest loaded reporting month (BigQuery). The Colab cumulative script uses the last day of its <code>REPORTING_MONTH</code> for the pathway window (readings dated from 60 days before that date through that date, the same window as the SQL), not the date it is run.</p>\n<p>Enrollment grain: <code>(member_cin, ecm_enrollment_start_date)</code>. Measurements for a CIN are available to <strong>each</strong> of that CIN&#x27;s enrollment episodes; selection uses that episode&#x27;s start date.</p>",
       "formula": "",
       "numerator": "",
       "denominator": "",
@@ -7560,7 +7560,7 @@
       "source_object": "",
       "tableau": "",
       "summary": "",
-      "plain_definition": "These rules match the cleaned cumulative members master script and the CORE SQL in this repo. As-of date for Pathway and phases: last day of the latest loaded reporting month (BigQuery). The Colab cumulative script uses the script run date for the pathway window. Enrollment grain: (member_cin, ecm_enrollment_start_date). Measurements for a CIN are available to each of that CIN's enrollment episodes; selection uses that episode's start date.",
+      "plain_definition": "These rules match the cleaned cumulative members master script and the CORE SQL in this repo. As-of date for Pathway and phases: last day of the latest loaded reporting month (BigQuery). The Colab cumulative script uses the last day of its REPORTING_MONTH for the pathway window (readings dated from 60 days before that date through that date, the same window as the SQL), not the date it is run. Enrollment grain: (member_cin, ecm_enrollment_start_date). Measurements for a CIN are available to each of that CIN's enrollment episodes; selection uses that episode's start date.",
       "subject_area": "Data tables and reference",
       "audience": "technical",
       "technical_notes": "",
@@ -7583,7 +7583,7 @@
         "effective_date"
       ],
       "provenance": "documented",
-      "search_text": "Metric definitions\nOverview\nOverview\nReference\nThese rules match the cleaned cumulative members master script and the CORE SQL in this repo.\nAs-of date for Pathway and phases: last day of the latest loaded reporting month (BigQuery). The Colab cumulative script uses the script run date for the pathway window.\nEnrollment grain: `(member_cin, ecm_enrollment_start_date)`. Measurements for a CIN are available to **each** of that CIN's enrollment episodes; selection uses that episode's start date.\ndocs/metric_definitions.md\nMetric definitions"
+      "search_text": "Metric definitions\nOverview\nOverview\nReference\nThese rules match the cleaned cumulative members master script and the CORE SQL in this repo.\nAs-of date for Pathway and phases: last day of the latest loaded reporting month (BigQuery). The Colab cumulative script uses the last day of its `REPORTING_MONTH` for the pathway window (readings dated from 60 days before that date through that date, the same window as the SQL), not the date it is run.\nEnrollment grain: `(member_cin, ecm_enrollment_start_date)`. Measurements for a CIN are available to **each** of that CIN's enrollment episodes; selection uses that episode's start date.\ndocs/metric_definitions.md\nMetric definitions"
     },
     {
       "entry_id": "metric-definitions.pathway",
@@ -8940,8 +8940,8 @@
       "topic": "Phases (Activity Log only)",
       "entry_type": "metric",
       "entry_type_label": "Metric",
-      "definition": "Requires `member_cin`, `activity_date`, and `description`. Filter: `accountable_provider = Vayu Health`.\n`as_of` = reporting-month end (BigQuery) / script run date (Colab).\nOnce Phase 1–4 dates/days are filled on MART / master, monthly runs **do not overwrite** them (fill blank only).\nNegative phase days are flagged in QA, not rewritten.",
-      "definition_html": "<p>Requires <code>member_cin</code>, <code>activity_date</code>, and <code>description</code>. Filter: <code>accountable_provider = Vayu Health</code>.</p>\n<p><code>as_of</code> = reporting-month end (BigQuery) / script run date (Colab).</p>\n<p>Once Phase 1–4 dates/days are filled on MART / master, monthly runs <strong>do not overwrite</strong> them (fill blank only).</p>\n<p>Negative phase days are flagged in QA, not rewritten.</p>",
+      "definition": "Requires `member_cin`, `activity_date`, and `description`. Filter: `accountable_provider = Vayu Health`.\n`as_of` = reporting-month end (BigQuery). The Colab cumulative script does not calculate phases: it keeps the Phase 1–4 dates and days already in last month's Cumulative Members File.\nOnce Phase 1–4 dates/days are filled on MART / master, monthly runs **do not overwrite** them (fill blank only).\nNegative phase days are flagged in QA, not rewritten.",
+      "definition_html": "<p>Requires <code>member_cin</code>, <code>activity_date</code>, and <code>description</code>. Filter: <code>accountable_provider = Vayu Health</code>.</p>\n<p><code>as_of</code> = reporting-month end (BigQuery). The Colab cumulative script does not calculate phases: it keeps the Phase 1–4 dates and days already in last month&#x27;s Cumulative Members File.</p>\n<p>Once Phase 1–4 dates/days are filled on MART / master, monthly runs <strong>do not overwrite</strong> them (fill blank only).</p>\n<p>Negative phase days are flagged in QA, not rewritten.</p>",
       "formula": "",
       "numerator": "",
       "denominator": "",
@@ -8952,7 +8952,7 @@
       "source_object": "",
       "tableau": "",
       "summary": "The start date and length of each program phase (1 to 4), based on specific activities logged in Sprite.",
-      "plain_definition": "Requires member_cin, activity_date, and description. Filter: accountable_provider = Vayu Health. as_of = reporting-month end (BigQuery) / script run date (Colab). Once Phase 1–4 dates/days are filled on MART / master, monthly runs do not overwrite them (fill blank only). Negative phase days are flagged in QA, not rewritten.",
+      "plain_definition": "Requires member_cin, activity_date, and description. Filter: accountable_provider = Vayu Health. as_of = reporting-month end (BigQuery). The Colab cumulative script does not calculate phases: it keeps the Phase 1–4 dates and days already in last month's Cumulative Members File. Once Phase 1–4 dates/days are filled on MART / master, monthly runs do not overwrite them (fill blank only). Negative phase days are flagged in QA, not rewritten.",
       "subject_area": "Enrollment and membership",
       "audience": "business",
       "technical_notes": "",
@@ -8981,7 +8981,7 @@
         "effective_date"
       ],
       "provenance": "documented",
-      "search_text": "Phases (Activity Log only)\nThe start date and length of each program phase (1 to 4), based on specific activities logged in Sprite.\nPhases (Activity Log only)\nPhases (Activity Log only)\nMetric\nRequires `member_cin`, `activity_date`, and `description`. Filter: `accountable_provider = Vayu Health`.\n`as_of` = reporting-month end (BigQuery) / script run date (Colab).\nOnce Phase 1–4 dates/days are filled on MART / master, monthly runs **do not overwrite** them (fill blank only).\nNegative phase days are flagged in QA, not rewritten.\ndocs/metric_definitions.md\nPhases (Activity Log only)"
+      "search_text": "Phases (Activity Log only)\nThe start date and length of each program phase (1 to 4), based on specific activities logged in Sprite.\nPhases (Activity Log only)\nPhases (Activity Log only)\nMetric\nRequires `member_cin`, `activity_date`, and `description`. Filter: `accountable_provider = Vayu Health`.\n`as_of` = reporting-month end (BigQuery). The Colab cumulative script does not calculate phases: it keeps the Phase 1–4 dates and days already in last month's Cumulative Members File.\nOnce Phase 1–4 dates/days are filled on MART / master, monthly runs **do not overwrite** them (fill blank only).\nNegative phase days are flagged in QA, not rewritten.\ndocs/metric_definitions.md\nPhases (Activity Log only)"
     },
     {
       "entry_id": "metric-definitions.phases-activity-log-only.phase-1",

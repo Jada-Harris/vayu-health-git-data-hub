@@ -1,7 +1,7 @@
 {
   "meta": {
-    "built_at": "2026-11-30T06:49:04Z",
-    "built_at_display": "30 Nov 2026, 06:49 UTC",
+    "built_at": "2026-11-30T19:14:38Z",
+    "built_at_display": "30 Nov 2026, 19:14 UTC",
     "built_at_date": "November 30, 2026",
     "published_entries": 1219,
     "source_file_count": 10
@@ -6480,23 +6480,23 @@
       "review_notes": [],
       "also_documented_in": [
         {
-          "entry_id": "metric-definitions.confirmed-glycemic-pathway-member-month.mart-member-pathway-monthly",
-          "name": "MART_Member_Pathway_Monthly",
-          "source_file": "docs/metric_definitions.md"
-        },
-        {
           "entry_id": "metric-definitions.confirmed-glycemic-pathway-member-month.core-member-pathway-monthly",
           "name": "CORE_Member_Pathway_Monthly",
           "source_file": "docs/metric_definitions.md"
         },
         {
-          "entry_id": "metric-definitions.confirmed-glycemic-pathway-member-month.vw-member-pathway-month",
-          "name": "VW_Member_Pathway_Month",
+          "entry_id": "metric-definitions.confirmed-glycemic-pathway-member-month.stg-member-pathway-monthly",
+          "name": "STG_Member_Pathway_Monthly",
           "source_file": "docs/metric_definitions.md"
         },
         {
-          "entry_id": "metric-definitions.confirmed-glycemic-pathway-member-month.stg-member-pathway-monthly",
-          "name": "STG_Member_Pathway_Monthly",
+          "entry_id": "metric-definitions.confirmed-glycemic-pathway-member-month.mart-member-pathway-monthly",
+          "name": "MART_Member_Pathway_Monthly",
+          "source_file": "docs/metric_definitions.md"
+        },
+        {
+          "entry_id": "metric-definitions.confirmed-glycemic-pathway-member-month.vw-member-pathway-month",
+          "name": "VW_Member_Pathway_Month",
           "source_file": "docs/metric_definitions.md"
         }
       ],
@@ -55196,8 +55196,8 @@
       "topic": "First exclusion reason",
       "entry_type": "rule",
       "entry_type_label": "Rule",
-      "definition": "Shasta and Humboldt use the membership file. Stanislaus uses the paired HbA1c file. A Cozeva member with no HbA1c row counts here after age passes. `parse_a1c_result` strips `%` and commas; `9` and `9.0` and `9%` become 9. Text that does not parse is stored NULL and cannot be split from a blank result (`non_numeric_a1c_collapsed_into_missing`).\n\nOrder: 3",
-      "definition_html": "<p>Shasta and Humboldt use the membership file. Stanislaus uses the paired HbA1c file. A Cozeva member with no HbA1c row counts here after age passes. <code>parse_a1c_result</code> strips <code>%</code> and commas; <code>9</code> and <code>9.0</code> and <code>9%</code> become 9. Text that does not parse is stored NULL and cannot be split from a blank result (<code>non_numeric_a1c_collapsed_into_missing</code>).\n\nOrder: 3</p>",
+      "definition": "Shasta and Humboldt use the membership file. Stanislaus uses the paired HbA1c file. A Cozeva member with no HbA1c row counts here after age passes. `parse_a1c_result` (one rule for all three counties) strips `%` and commas; `9` and `9.0` and `9%` become 9. Any other text is stored NULL, even when it contains a digit (`Repeat in 3 mo` is NULL, not 3) and cannot be split from a blank result (`non_numeric_a1c_collapsed_into_missing`).\n\nOrder: 3",
+      "definition_html": "<p>Shasta and Humboldt use the membership file. Stanislaus uses the paired HbA1c file. A Cozeva member with no HbA1c row counts here after age passes. <code>parse_a1c_result</code> (one rule for all three counties) strips <code>%</code> and commas; <code>9</code> and <code>9.0</code> and <code>9%</code> become 9. Any other text is stored NULL, even when it contains a digit (<code>Repeat in 3 mo</code> is NULL, not 3) and cannot be split from a blank result (<code>non_numeric_a1c_collapsed_into_missing</code>).\n\nOrder: 3</p>",
       "formula": "",
       "numerator": "",
       "denominator": "",
@@ -55208,7 +55208,7 @@
       "source_object": "",
       "tableau": "",
       "summary": "No usable A1c result on the list.",
-      "plain_definition": "Shasta and Humboldt use the membership file. Stanislaus uses the paired HbA1c file. A Cozeva member with no HbA1c row counts here after age passes. parse_a1c_result strips % and commas; 9 and 9.0 and 9% become 9. Text that does not parse is stored NULL and cannot be split from a blank result (non_numeric_a1c_collapsed_into_missing). Order: 3",
+      "plain_definition": "Shasta and Humboldt use the membership file. Stanislaus uses the paired HbA1c file. A Cozeva member with no HbA1c row counts here after age passes. parse_a1c_result (one rule for all three counties) strips % and commas; 9 and 9.0 and 9% become 9. Any other text is stored NULL, even when it contains a digit (Repeat in 3 mo is NULL, not 3) and cannot be split from a blank result (non_numeric_a1c_collapsed_into_missing). Order: 3",
       "subject_area": "Sourcing and eligibility",
       "audience": "business",
       "technical_notes": "",
@@ -55234,7 +55234,7 @@
         "effective_date"
       ],
       "provenance": "documented",
-      "search_text": "excluded_missing_or_non_numeric_a1c\nNo usable A1c result on the list.\nH. Sourcing-list file dashboard (canonical)\nFirst exclusion reason\nRule\nShasta and Humboldt use the membership file. Stanislaus uses the paired HbA1c file. A Cozeva member with no HbA1c row counts here after age passes. `parse_a1c_result` strips `%` and commas; `9` and `9.0` and `9%` become 9. Text that does not parse is stored NULL and cannot be split from a blank result (`non_numeric_a1c_collapsed_into_missing`).\n\nOrder: 3\ndocs/sourcing_history.md\nFirst exclusion reason"
+      "search_text": "excluded_missing_or_non_numeric_a1c\nNo usable A1c result on the list.\nH. Sourcing-list file dashboard (canonical)\nFirst exclusion reason\nRule\nShasta and Humboldt use the membership file. Stanislaus uses the paired HbA1c file. A Cozeva member with no HbA1c row counts here after age passes. `parse_a1c_result` (one rule for all three counties) strips `%` and commas; `9` and `9.0` and `9%` become 9. Any other text is stored NULL, even when it contains a digit (`Repeat in 3 mo` is NULL, not 3) and cannot be split from a blank result (`non_numeric_a1c_collapsed_into_missing`).\n\nOrder: 3\ndocs/sourcing_history.md\nFirst exclusion reason"
     },
     {
       "entry_id": "sourcing-history.h-sourcing-list-file-dashboard-canonical.first-exclusion-reason.excluded-a1c-outside-12-months",

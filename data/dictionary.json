@@ -1,7 +1,7 @@
 {
   "meta": {
-    "built_at": "2026-12-01T22:46:44Z",
-    "built_at_display": "01 Dec 2026, 22:46 UTC",
+    "built_at": "2026-12-01T22:53:37Z",
+    "built_at_display": "01 Dec 2026, 22:53 UTC",
     "built_at_date": "December 1, 2026",
     "published_entries": 1166,
     "source_file_count": 10
@@ -6627,13 +6627,8 @@
       "review_notes": [],
       "also_documented_in": [
         {
-          "entry_id": "metric-definitions.confirmed-glycemic-pathway-member-month.stg-member-pathway-monthly",
-          "name": "STG_Member_Pathway_Monthly",
-          "source_file": "docs/metric_definitions.md"
-        },
-        {
-          "entry_id": "metric-definitions.confirmed-glycemic-pathway-member-month.mart-member-pathway-monthly",
-          "name": "MART_Member_Pathway_Monthly",
+          "entry_id": "metric-definitions.confirmed-glycemic-pathway-member-month.vw-member-pathway-month",
+          "name": "VW_Member_Pathway_Month",
           "source_file": "docs/metric_definitions.md"
         },
         {
@@ -6642,8 +6637,13 @@
           "source_file": "docs/metric_definitions.md"
         },
         {
-          "entry_id": "metric-definitions.confirmed-glycemic-pathway-member-month.vw-member-pathway-month",
-          "name": "VW_Member_Pathway_Month",
+          "entry_id": "metric-definitions.confirmed-glycemic-pathway-member-month.mart-member-pathway-monthly",
+          "name": "MART_Member_Pathway_Monthly",
+          "source_file": "docs/metric_definitions.md"
+        },
+        {
+          "entry_id": "metric-definitions.confirmed-glycemic-pathway-member-month.stg-member-pathway-monthly",
+          "name": "STG_Member_Pathway_Monthly",
           "source_file": "docs/metric_definitions.md"
         }
       ],

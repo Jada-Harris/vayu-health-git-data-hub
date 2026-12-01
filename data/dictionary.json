@@ -1,7 +1,7 @@
 {
   "meta": {
-    "built_at": "2026-12-01T23:15:06Z",
-    "built_at_display": "01 Dec 2026, 23:15 UTC",
+    "built_at": "2026-12-01T23:41:57Z",
+    "built_at_display": "01 Dec 2026, 23:41 UTC",
     "built_at_date": "December 1, 2026",
     "published_entries": 1166,
     "source_file_count": 10
@@ -6627,23 +6627,23 @@
       "review_notes": [],
       "also_documented_in": [
         {
-          "entry_id": "metric-definitions.confirmed-glycemic-pathway-member-month.stg-member-pathway-monthly",
-          "name": "STG_Member_Pathway_Monthly",
-          "source_file": "docs/metric_definitions.md"
-        },
-        {
           "entry_id": "metric-definitions.confirmed-glycemic-pathway-member-month.mart-member-pathway-monthly",
           "name": "MART_Member_Pathway_Monthly",
           "source_file": "docs/metric_definitions.md"
         },
         {
-          "entry_id": "metric-definitions.confirmed-glycemic-pathway-member-month.vw-member-pathway-month",
-          "name": "VW_Member_Pathway_Month",
+          "entry_id": "metric-definitions.confirmed-glycemic-pathway-member-month.core-member-pathway-monthly",
+          "name": "CORE_Member_Pathway_Monthly",
           "source_file": "docs/metric_definitions.md"
         },
         {
-          "entry_id": "metric-definitions.confirmed-glycemic-pathway-member-month.core-member-pathway-monthly",
-          "name": "CORE_Member_Pathway_Monthly",
+          "entry_id": "metric-definitions.confirmed-glycemic-pathway-member-month.stg-member-pathway-monthly",
+          "name": "STG_Member_Pathway_Monthly",
+          "source_file": "docs/metric_definitions.md"
+        },
+        {
+          "entry_id": "metric-definitions.confirmed-glycemic-pathway-member-month.vw-member-pathway-month",
+          "name": "VW_Member_Pathway_Month",
           "source_file": "docs/metric_definitions.md"
         }
       ],
@@ -6930,8 +6930,8 @@
       "search_text": "outcome_family\nCore (VayuHealth_Program_CORE)\nVW_Clinical_Outcome_MoM_Freeze\nField\nOutcome summarized on the row.\n\nAllowed values / units: `A1C`, `PHQ9`, `DDS`, `GAD7`, `PAM`\n\nBlank means: Never blank.\n\nExample: A1C\nResults MART\nType: STRING\ndocs/data_dictionary.md\nVW_Clinical_Outcome_MoM_Freeze"
     },
     {
-      "entry_id": "data-dictionary.core-vayuhealth-program-core.vw-clinical-outcome-mom-freeze.eligible-members",
-      "name": "eligible_members",
+      "entry_id": "data-dictionary.core-vayuhealth-program-core.vw-clinical-outcome-mom-freeze.active-members",
+      "name": "active_members",
       "category": "Core (VayuHealth_Program_CORE)",
       "topic": "VW_Clinical_Outcome_MoM_Freeze",
       "entry_type": "field",
@@ -6972,7 +6972,7 @@
         "effective_date"
       ],
       "provenance": "documented",
-      "search_text": "eligible_members\nCore (VayuHealth_Program_CORE)\nVW_Clinical_Outcome_MoM_Freeze\nField\nActive-during-month roster count for the freeze.\n\nAllowed values / units: ≥ 0\n\nBlank means: Never blank.\n\nExample: 318\nResults MART\nType: INT64\ndocs/data_dictionary.md\nVW_Clinical_Outcome_MoM_Freeze"
+      "search_text": "active_members\nCore (VayuHealth_Program_CORE)\nVW_Clinical_Outcome_MoM_Freeze\nField\nActive-during-month roster count for the freeze.\n\nAllowed values / units: ≥ 0\n\nBlank means: Never blank.\n\nExample: 318\nResults MART\nType: INT64\ndocs/data_dictionary.md\nVW_Clinical_Outcome_MoM_Freeze"
     },
     {
       "entry_id": "data-dictionary.core-vayuhealth-program-core.vw-clinical-outcome-mom-freeze.population-rule",

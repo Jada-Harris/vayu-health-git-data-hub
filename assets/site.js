@@ -48,6 +48,11 @@
     };
   }
 
+  // Badge for entries whose documented approval line starts with "Draft" (set by the site build).
+  function draftBadge(row) {
+    return row.draft ? ' <span class="draft-badge">' + esc("Draft - pending review") + "</span>" : "";
+  }
+
   // The short plain-English text shown in the "What it means" column.
   function meaning(row) {
     return row.summary || row.plain_definition || row.definition || "";
@@ -123,6 +128,7 @@
           if (type === "display") {
             var also = (row.also_documented_in || []).length;
             return '<a href="entries/' + esc(row.entry_id) + '.html">' + esc(row.name) + "</a>"
+              + draftBadge(row)
               + '<span class="topic">' + esc(row.category) + "</span>"
               + (also ? '<span class="also">Same name in ' + also + " other place" + (also === 1 ? "" : "s") + "</span>" : "");
           }

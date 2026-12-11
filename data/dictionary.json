@@ -1,8 +1,8 @@
 {
   "meta": {
-    "built_at": "2026-12-10T19:06:44Z",
-    "built_at_display": "10 Dec 2026, 19:06 UTC",
-    "built_at_date": "December 10, 2026",
+    "built_at": "2026-12-11T23:20:50Z",
+    "built_at_display": "11 Dec 2026, 23:20 UTC",
+    "built_at_date": "December 11, 2026",
     "published_entries": 1191,
     "source_file_count": 10
   },
@@ -6627,11 +6627,6 @@
       "review_notes": [],
       "also_documented_in": [
         {
-          "entry_id": "metric-definitions.confirmed-glycemic-pathway-member-month.stg-member-pathway-monthly",
-          "name": "STG_Member_Pathway_Monthly",
-          "source_file": "docs/metric_definitions.md"
-        },
-        {
           "entry_id": "metric-definitions.confirmed-glycemic-pathway-member-month.vw-member-pathway-month",
           "name": "VW_Member_Pathway_Month",
           "source_file": "docs/metric_definitions.md"
@@ -6644,6 +6639,11 @@
         {
           "entry_id": "metric-definitions.confirmed-glycemic-pathway-member-month.mart-member-pathway-monthly",
           "name": "MART_Member_Pathway_Monthly",
+          "source_file": "docs/metric_definitions.md"
+        },
+        {
+          "entry_id": "metric-definitions.confirmed-glycemic-pathway-member-month.stg-member-pathway-monthly",
+          "name": "STG_Member_Pathway_Monthly",
           "source_file": "docs/metric_definitions.md"
         }
       ],
@@ -6711,8 +6711,8 @@
       "topic": "VW_Clinical_Outcome_MoM_Freeze",
       "entry_type": "object",
       "entry_type_label": "Object",
-      "definition": "Tableau MoM **freeze** view. One published row per `reporting_month` × `outcome_family` (`A1C`, `PHQ9`, `DDS`, `GAD7`, `PAM`). Roster = `VW_Member_Month` with `active_during_month = Yes`. Scores = `MART_Cumulative_Members` at freeze time (current book). Member-grain audit: `MART_Clinical_Outcome_Month_Member` (PHI — not for Tableau). Refreshed with the monthly clinical-outcome freeze run, which fills every active month through the reporting month (or one month only, when asked). Spec: `docs/clinical_outcomes_reporting_month_snapshot_spec.md`.\nIn Tableau: X = `reporting_month_date`; filter `outcome_family`; use ATTR/MIN/MAX on measures. `*_pct` fields are fractions 0–1.",
-      "definition_html": "<p>Tableau MoM <strong>freeze</strong> view. One published row per <code>reporting_month</code> × <code>outcome_family</code> (<code>A1C</code>, <code>PHQ9</code>, <code>DDS</code>, <code>GAD7</code>, <code>PAM</code>). Roster = <code>VW_Member_Month</code> with <code>active_during_month = Yes</code>. Scores = <code>MART_Cumulative_Members</code> at freeze time (current book). Member-grain audit: <code>MART_Clinical_Outcome_Month_Member</code> (PHI — not for Tableau). Refreshed with the monthly clinical-outcome freeze run, which fills every active month through the reporting month (or one month only, when asked). Spec: <code>docs/clinical_outcomes_reporting_month_snapshot_spec.md</code>.</p>\n<p>In Tableau: X = <code>reporting_month_date</code>; filter <code>outcome_family</code>; use ATTR/MIN/MAX on measures. <code>*_pct</code> fields are fractions 0–1.</p>",
+      "definition": "Tableau MoM **freeze** view. One published row per `reporting_month` × `outcome_family` (`A1C`, `PHQ9`, `DDS`, `GAD7`, `PAM`). Roster = `VW_Member_Month` with `active_during_month = Yes`. Scores = `MART_Cumulative_Members` at freeze time (current book). Member-grain audit: `MART_Clinical_Outcome_Month_Member` (PHI — not for Tableau). Refreshed with the monthly clinical-outcome freeze run, which fills every active month through the reporting month (or one month only, when asked).\nIn Tableau: X = `reporting_month_date`; filter `outcome_family`; use ATTR/MIN/MAX on measures. `*_pct` fields are fractions 0–1.",
+      "definition_html": "<p>Tableau MoM <strong>freeze</strong> view. One published row per <code>reporting_month</code> × <code>outcome_family</code> (<code>A1C</code>, <code>PHQ9</code>, <code>DDS</code>, <code>GAD7</code>, <code>PAM</code>). Roster = <code>VW_Member_Month</code> with <code>active_during_month = Yes</code>. Scores = <code>MART_Cumulative_Members</code> at freeze time (current book). Member-grain audit: <code>MART_Clinical_Outcome_Month_Member</code> (PHI — not for Tableau). Refreshed with the monthly clinical-outcome freeze run, which fills every active month through the reporting month (or one month only, when asked).</p>\n<p>In Tableau: X = <code>reporting_month_date</code>; filter <code>outcome_family</code>; use ATTR/MIN/MAX on measures. <code>*_pct</code> fields are fractions 0–1.</p>",
       "formula": "",
       "numerator": "",
       "denominator": "",
@@ -6723,7 +6723,7 @@
       "source_object": "",
       "tableau": "",
       "summary": "",
-      "plain_definition": "Tableau MoM freeze view. One published row per reporting_month × outcome_family (A1C, PHQ9, DDS, GAD7, PAM). Roster = VW_Member_Month with active_during_month = Yes. Scores = MART_Cumulative_Members at freeze time (current book). Member-grain audit: MART_Clinical_Outcome_Month_Member (PHI — not for Tableau). Refreshed with the monthly clinical-outcome freeze run, which fills every active month through the reporting month (or one month only, when asked). Spec: docs/clinical_outcomes_reporting_month_snapshot_spec.md. In Tableau: X = reporting_month_date; filter outcome_family; use ATTR/MIN/MAX on measures. *_pct fields are fractions 0–1.",
+      "plain_definition": "Tableau MoM freeze view. One published row per reporting_month × outcome_family (A1C, PHQ9, DDS, GAD7, PAM). Roster = VW_Member_Month with active_during_month = Yes. Scores = MART_Cumulative_Members at freeze time (current book). Member-grain audit: MART_Clinical_Outcome_Month_Member (PHI — not for Tableau). Refreshed with the monthly clinical-outcome freeze run, which fills every active month through the reporting month (or one month only, when asked). In Tableau: X = reporting_month_date; filter outcome_family; use ATTR/MIN/MAX on measures. *_pct fields are fractions 0–1.",
       "subject_area": "Clinical outcomes",
       "audience": "technical",
       "technical_notes": "",
@@ -6747,7 +6747,7 @@
         "effective_date"
       ],
       "provenance": "documented",
-      "search_text": "VW_Clinical_Outcome_MoM_Freeze\nCore (VayuHealth_Program_CORE)\nVW_Clinical_Outcome_MoM_Freeze\nObject\nTableau MoM **freeze** view. One published row per `reporting_month` × `outcome_family` (`A1C`, `PHQ9`, `DDS`, `GAD7`, `PAM`). Roster = `VW_Member_Month` with `active_during_month = Yes`. Scores = `MART_Cumulative_Members` at freeze time (current book). Member-grain audit: `MART_Clinical_Outcome_Month_Member` (PHI — not for Tableau). Refreshed with the monthly clinical-outcome freeze run, which fills every active month through the reporting month (or one month only, when asked). Spec: `docs/clinical_outcomes_reporting_month_snapshot_spec.md`.\nIn Tableau: X = `reporting_month_date`; filter `outcome_family`; use ATTR/MIN/MAX on measures. `*_pct` fields are fractions 0–1.\ndocs/data_dictionary.md\nVW_Clinical_Outcome_MoM_Freeze"
+      "search_text": "VW_Clinical_Outcome_MoM_Freeze\nCore (VayuHealth_Program_CORE)\nVW_Clinical_Outcome_MoM_Freeze\nObject\nTableau MoM **freeze** view. One published row per `reporting_month` × `outcome_family` (`A1C`, `PHQ9`, `DDS`, `GAD7`, `PAM`). Roster = `VW_Member_Month` with `active_during_month = Yes`. Scores = `MART_Cumulative_Members` at freeze time (current book). Member-grain audit: `MART_Clinical_Outcome_Month_Member` (PHI — not for Tableau). Refreshed with the monthly clinical-outcome freeze run, which fills every active month through the reporting month (or one month only, when asked).\nIn Tableau: X = `reporting_month_date`; filter `outcome_family`; use ATTR/MIN/MAX on measures. `*_pct` fields are fractions 0–1.\ndocs/data_dictionary.md\nVW_Clinical_Outcome_MoM_Freeze"
     },
     {
       "entry_id": "data-dictionary.core-vayuhealth-program-core.vw-clinical-outcome-mom-freeze.snapshot-id",

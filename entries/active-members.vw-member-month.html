@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VW_Member_Month · Vayu Health Git Data Hub</title>
+  <meta name="theme-color" content="#464C4F">
+  
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-bar">
+      <a class="brand" href="../index.html"><img class="brand-logo" src="../assets/vayu-logo-horizontal.webp" alt="Vayu Health"></a>
+      
+      <nav class="site-nav" aria-label="Site">
+        <a href="../dictionary.html">Data Dictionary</a>
+        <a href="../dashboards.html">Dashboards</a>
+        <a href="../glossary.html">Glossary</a>
+        <a href="../methods.html">Methods &amp; Updates</a>
+      </nav>
+    
+      
+      <p class="last-updated">Last Updated: <time datetime="2026-12-21T22:19:09Z" title="When this website was generated. This is not the effective date of a definition.">December 21, 2026</time></p>
+    
+    </div>
+  </header>
+  <main id="content" class="wrap">
+    
+    <section class="intro">
+      <p class="crumbs"><a href="../dictionary.html">Data Dictionary</a> / Data tables and reference</p>
+      <h1>VW_Member_Month</h1>
+      <p class="meta-line">
+        <span class="type-pill">Object</span>
+        
+        <span class="topic">VW_Member_Month</span>
+      </p>
+    </section>
+    
+    <div class="detail-row"><h2>Business definition</h2><p>Tableau shows the snake_case columns with spaces and capitals (<code>ecm_enrollment_start_date</code> appears as <code>Ecm Enrollment Start Date</code>). The rule is the same as above.</p>
+<p>Shasta and Stanislaus: change the last condition to <code>STARTSWITH([County], &quot;Shasta&quot;)</code> or <code>STARTSWITH([County], &quot;Stanislaus&quot;)</code>.</p>
+<p>The member-month view repeats each episode&#x27;s dates on every month row, so <code>COUNTD</code> still counts each member once. If the Reporting Month filter leaves out the latest months, members who enrolled in those months are left out too. Keep the filter&#x27;s end at the latest month for this card.</p>
+<p>For a count by month, use the month flags instead: <code>active_at_month_end = &quot;Yes&quot;</code> (still enrolled on the last day of the month) or <code>active_during_month = &quot;Yes&quot;</code> (enrolled at least one day of the month), with <code>reporting_month_date</code> on Columns. See <code>member_month_kpis.md</code>.</p></div>
+    <div class="detail-row"><h2>Same name is also defined in</h2><p>These entries share this name. Check which one matches the dashboard you are reading.</p><ul><li><a href="data-dictionary.mart-prod-vayuhealth-program-mart-vayuhealth-program-prod.vw-member-month.html">VW_Member_Month</a> <span class="topic">docs/data_dictionary.md</span></li></ul></div><div class="detail-row terms"><h2>Terms used on this page</h2><ul><li><strong>Tableau</strong>: The dashboard tool Vayu uses for program reporting.</li></ul><p><a href="../glossary.html">Full glossary</a></p></div><div class="detail-row"><h2>Same heading</h2><ul><li><a href="active-members.vw-member-month.of-active-humboldt-members.html"># of Active Humboldt Members</a> <span class="type-pill">Tableau calculation</span></li><li><a href="active-members.vw-member-month.of-active-members.html"># of Active Members</a> <span class="type-pill">Tableau calculation</span></li></ul></div>
+    <details class="technical-details">
+      <summary>Technical details (for analysts)</summary>
+      <p class="provenance">Documented business meaning. This page does not recompute the rule.</p>
+      <div class="detail-row"><h2>Where this definition is written</h2><p><code>docs/tableau/active_members.md</code> line 54</p></div><div class="detail-row"><h2>Stable entry ID</h2><p><code>active-members.vw-member-month</code></p></div>
+    </details>
+    
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="footer-brand">Vayu Health Git Data Hub</p>
+      
+    <p class="banner">
+      Website built <time datetime="2026-12-21T22:19:09Z">21 Dec 2026, 22:19 UTC</time>.
+      This is when the site was generated. It is not the effective date of a definition.
+      An effective date is shown on an entry only when the source document states one.
+    </p>
+    
+      <p>Definitions only. Pipeline folders and workflows stay off this site.</p>
+      <nav aria-label="Footer">
+        <a href="../index.html">Home</a>
+        <a href="../dictionary.html">Data Dictionary</a>
+        <a href="../dashboards.html">Dashboards</a>
+        <a href="../glossary.html">Glossary</a>
+        <a href="../methods.html">Methods &amp; Updates</a>
+      </nav>
+    </div>
+  </footer>
+  
+</body>
+</html>

@@ -22,7 +22,7 @@
       </nav>
     
       
-      <p class="last-updated">Last Updated: <time datetime="2026-12-22T23:22:19Z" title="When this website was generated. This is not the effective date of a definition.">December 22, 2026</time></p>
+      <p class="last-updated">Last Updated: <time datetime="2026-12-22T23:33:09Z" title="When this website was generated. This is not the effective date of a definition.">December 22, 2026</time></p>
     
     </div>
   </header>
@@ -39,7 +39,7 @@
     </section>
     
     <div class="detail-row"><h2>Business definition</h2><p>Apps Script stores unconstrained STRING values. Flags use this token list after <code>LOWER(TRIM(...))</code>:</p>
-<p>Blank <code>verified_eligible</code> on the outreach-ready list → <code>pending_verification_flag = 1</code> and <code>verification_status = pending</code>. Blank <code>verified_eligible</code> for a member who did not make <code>on_final_outreach_ready_list</code> → <code>verification_status = not_on_outreach_list</code> and <code>pending_verification_flag = 0</code>. Those members were never on the Eligibility Verification worklist, so outreach had no cell to fill. If the month has no outcome snapshot, a blank still counts as pending. Any other non-blank token is <code>verification_status = unmapped</code> and <code>sheet_value_unmapped_flag = 1</code>. It is not counted as eligible, not eligible, or pending. Review those rows before trusting scorecards.</p>
+<p>Blank <code>verified_eligible</code> on the outreach-ready list → <code>pending_verification_flag = 1</code> and <code>verification_status = pending</code>. Blank <code>verified_eligible</code> for a member who did not make <code>on_final_outreach_ready_list</code> → <code>verification_status</code> stays blank and <code>pending_verification_flag = 0</code>. Those members were never on the Eligibility Verification worklist, so they are not part of the verification-status chart. If the month has no outcome snapshot, a blank still counts as pending. Any other non-blank token is <code>verification_status = unmapped</code> and <code>sheet_value_unmapped_flag = 1</code>. It is not counted as eligible, not eligible, or pending. Review those rows before trusting scorecards.</p>
 <p><code>dm_type_populated_flag</code> is 1 when <code>dm_type</code> is non-blank. It is not a yes/no field.</p></div>
     <div class="detail-row terms"><h2>Terms used on this page</h2><ul><li><strong>Apps Script</strong>: Google&#x27;s built-in scripting tool for Sheets, Drive, and Gmail. Our automations in the automation/ folder run there.</li></ul><p><a href="../glossary.html">Full glossary</a></p></div><div class="detail-row"><h2>Same heading</h2><ul><li><a href="sourcing-history.i-sourcing-members-reporting-view.sheet-yes-no-dictionary.no.html">no</a> <span class="type-pill">Rule</span></li><li><a href="sourcing-history.i-sourcing-members-reporting-view.sheet-yes-no-dictionary.not-eligible-verified-eligible-only.html">not eligible (Verified Eligible? only)</a> <span class="type-pill">Rule</span></li><li><a href="sourcing-history.i-sourcing-members-reporting-view.sheet-yes-no-dictionary.yes.html">yes</a> <span class="type-pill">Rule</span></li></ul></div>
     <details class="technical-details">
@@ -54,7 +54,7 @@
       <p class="footer-brand">Vayu Health Git Data Hub</p>
       
     <p class="banner">
-      Website built <time datetime="2026-12-22T23:22:19Z">22 Dec 2026, 23:22 UTC</time>.
+      Website built <time datetime="2026-12-22T23:33:09Z">22 Dec 2026, 23:33 UTC</time>.
       This is when the site was generated. It is not the effective date of a definition.
       An effective date is shown on an entry only when the source document states one.
     </p>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exit dates on a currently enrolled episode (Enrolled) · Vayu Health Git Data Hub</title>
+  <meta name="theme-color" content="#464C4F">
+  
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-bar">
+      <a class="brand" href="../index.html"><img class="brand-logo" src="../assets/vayu-logo-horizontal.webp" alt="Vayu Health"></a>
+      
+      <nav class="site-nav" aria-label="Site">
+        <a href="../dictionary.html">Data Dictionary</a>
+        <a href="../dashboards.html">Dashboards</a>
+        <a href="../glossary.html">Glossary</a>
+        <a href="../methods.html">Methods &amp; Updates</a>
+      </nav>
+    
+      
+      <p class="last-updated">Last Updated: <time datetime="2026-12-22T21:21:41Z" title="When this website was generated. This is not the effective date of a definition.">December 22, 2026</time></p>
+    
+    </div>
+  </header>
+  <main id="content" class="wrap">
+    
+    <section class="intro">
+      <p class="crumbs"><a href="../dictionary.html">Data Dictionary</a> / Enrollment and membership</p>
+      <h1>Exit dates on a currently enrolled episode (Enrolled)</h1>
+      <p class="meta-line">
+        <span class="type-pill">Metric</span>
+        
+        <span class="topic">Exit dates on a currently enrolled episode (Enrolled)</span>
+      </p>
+    </section>
+    <div class="summary-box"><h2>In plain terms</h2><p>If a member is enrolled in our program this month, any end or discontinuation date on that enrollment came from another program, so it is blanked.</p></div>
+    <div class="detail-row"><h2>Business definition</h2><p>Sprite sometimes carries another program&#x27;s exit (or an older enrollment&#x27;s exit) onto a member who is <strong>Enrolled</strong> in our program. The date can be before or after our start date.</p>
+<p>Rule, the same in the Cumulative Members File and in BigQuery:</p>
+<ol><li>The episode is on this month&#x27;s <strong>Enrolled Members</strong> export, matched on member CIN + ECM enrollment start date</li><li>Its <code>workflowStatus</code> on that export is <code>Enrolled</code></li><li>The ECM enrollment start date is populated</li></ol>
+<p>→ Blank the ECM enrollment end date, discontinuation date, discontinuation reason and reason code, whatever the date, and set workflow status to <code>Enrolled</code>. The member&#x27;s earlier, closed episodes keep their dates. Members not on this month&#x27;s export, or not Enrolled on it, keep their dates.</p>
+<p>Example: Enrolled in November 2026 with a March 2026 start, but the export shows an October 2026 discontinuation from another program → blank the October date.</p>
+<p><strong>Cumulative Members File (pandas):</strong> the stale-discontinuation step runs after discontinuations are applied and again after the enrollment date rules. When the export row has no start date, the member&#x27;s latest episode is used. This is the one exception to the lock on saved exit dates.</p>
+<p><strong>BigQuery:</strong> &quot;this month&quot; is the latest <code>reporting_month_date</code> on <code>STG_Member_Demographics</code> rows with <code>source_population = enrolled</code> (the month just loaded). <code>CORE_Member_Enrollments</code> sets <code>enrolled_on_current_export</code> and blanks the dates; <code>MART_Cumulative_Members_Incoming</code> blanks them again after the discontinuations join and clears the MIF reasons. The monthly MERGE <strong>accepts Incoming NULL</strong> on <code>discontinuation_date</code> / <code>ecm_enrollment_end_date</code> for Enrolled rows, so it also clears a date already stored on MART. Other rows keep fill-blank behavior for those exit dates.</p></div>
+    <div class="detail-row terms"><h2>Terms used on this page</h2><ul><li><strong>BigQuery</strong>: Google&#x27;s cloud database where the pipeline stores its tables.</li><li><strong>CIN</strong>: Client Index Number: the Medi-Cal member ID. It is PHI. Never type a real one into GitHub.</li><li><strong>Cumulative Members</strong>: The permanent list of every Vayu enrollment episode, kept in MART_Cumulative_Members.</li><li><strong>ECM</strong>: Enhanced Care Management: the Medi-Cal (CalAIM) benefit that pays Vayu to coordinate care for members with complex needs.</li><li><strong>MART</strong>: The BigQuery layer of analysis-ready tables, such as one row per member or per member per month.</li><li><strong>MERGE</strong>: A database step that updates rows that already exist and adds rows that are new, without duplicating them.</li><li><strong>MIF</strong>: Member Information File: the ECM file shared with the health plan. It holds discontinuation reasons and population-of-focus flags.</li><li><strong>Sprite</strong>: Sprite Health, Vayu&#x27;s EHR and care management system. Monthly reports are exported from it.</li></ul><p><a href="../glossary.html">Full glossary</a></p></div>
+    <details class="technical-details">
+      <summary>Technical details (for analysts)</summary>
+      <p class="provenance">Documented business meaning. This page does not recompute the rule.</p>
+      <div class="detail-row"><h2>Where this definition is written</h2><p><code>docs/metric_definitions.md</code> line 90</p></div><div class="detail-row"><h2>Stable entry ID</h2><p><code>metric-definitions.exit-dates-on-a-currently-enrolled-episode-enrolled</code></p></div>
+    </details>
+    
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="footer-brand">Vayu Health Git Data Hub</p>
+      
+    <p class="banner">
+      Website built <time datetime="2026-12-22T21:21:41Z">22 Dec 2026, 21:21 UTC</time>.
+      This is when the site was generated. It is not the effective date of a definition.
+      An effective date is shown on an entry only when the source document states one.
+    </p>
+    
+      <p>Definitions only. Pipeline folders and workflows stay off this site.</p>
+      <nav aria-label="Footer">
+        <a href="../index.html">Home</a>
+        <a href="../dictionary.html">Data Dictionary</a>
+        <a href="../dashboards.html">Dashboards</a>
+        <a href="../glossary.html">Glossary</a>
+        <a href="../methods.html">Methods &amp; Updates</a>
+      </nav>
+    </div>
+  </footer>
+  
+</body>
+</html>

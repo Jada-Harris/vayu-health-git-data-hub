@@ -22,7 +22,7 @@
       </nav>
     
       
-      <p class="last-updated">Last Updated: <time datetime="2026-12-22T00:08:01Z" title="When this website was generated. This is not the effective date of a definition.">December 22, 2026</time></p>
+      <p class="last-updated">Last Updated: <time datetime="2026-12-22T21:21:41Z" title="When this website was generated. This is not the effective date of a definition.">December 22, 2026</time></p>
     
     </div>
   </header>
@@ -38,7 +38,7 @@
       </p>
     </section>
     <div class="summary-box"><h2>In plain terms</h2><p>Where two member fields come from: population of focus (POF) from the Demographics tab, and discontinuation reasons from the MIF.</p></div>
-    <div class="detail-row"><h2>Business definition</h2><p>On MERGE, a non-blank MIF reason or code replaces the stored value. A blank MIF value does not clear a reason already on MART, <strong>except</strong> when the Enrolled stale-discontinuation rule below clears <code>discontinuation_date</code> — then reason/code are cleared too.</p></div>
+    <div class="detail-row"><h2>Business definition</h2><p>On MERGE, a non-blank MIF reason or code replaces the stored value. A blank MIF value does not clear a reason already on MART, <strong>except</strong> when the Enrolled exit-date rule below clears <code>discontinuation_date</code> — then reason/code are cleared too.</p></div>
     <div class="detail-row terms"><h2>Terms used on this page</h2><ul><li><strong>MART</strong>: The BigQuery layer of analysis-ready tables, such as one row per member or per member per month.</li><li><strong>MERGE</strong>: A database step that updates rows that already exist and adds rows that are new, without duplicating them.</li><li><strong>MIF</strong>: Member Information File: the ECM file shared with the health plan. It holds discontinuation reasons and population-of-focus flags.</li><li><strong>POF</strong>: Population of focus: the ECM eligibility group a member qualifies under.</li></ul><p><a href="../glossary.html">Full glossary</a></p></div><div class="detail-row"><h2>Same heading</h2><ul><li><a href="metric-definitions.field-sources.discontinuation-reason.html">discontinuation_reason</a> <span class="type-pill">Field</span></li><li><a href="metric-definitions.field-sources.discontinuation-reason-code.html">discontinuation_reason_code</a> <span class="type-pill">Field</span></li><li><a href="metric-definitions.field-sources.pof.html">pof</a> <span class="type-pill">Field</span></li></ul></div>
     <details class="technical-details">
       <summary>Technical details (for analysts)</summary>
@@ -52,7 +52,7 @@
       <p class="footer-brand">Vayu Health Git Data Hub</p>
       
     <p class="banner">
-      Website built <time datetime="2026-12-22T00:08:01Z">22 Dec 2026, 00:08 UTC</time>.
+      Website built <time datetime="2026-12-22T21:21:41Z">22 Dec 2026, 21:21 UTC</time>.
       This is when the site was generated. It is not the effective date of a definition.
       An effective date is shown on an entry only when the source document states one.
     </p>

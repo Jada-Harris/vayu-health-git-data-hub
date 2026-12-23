@@ -22,7 +22,7 @@
       </nav>
     
       
-      <p class="last-updated">Last Updated: <time datetime="2026-12-22T23:33:09Z" title="When this website was generated. This is not the effective date of a definition.">December 22, 2026</time></p>
+      <p class="last-updated">Last Updated: <time datetime="2026-12-23T03:11:33Z" title="When this website was generated. This is not the effective date of a definition.">December 23, 2026</time></p>
     
     </div>
   </header>
@@ -38,7 +38,7 @@
       </p>
     </section>
     
-    <div class="detail-row"><h2>Business definition</h2><p>Connect only to <code>VW_Sourcing_Members</code>. Filter <code>sourcing_month</code> and <code>county</code>. Scorecards: <code>SUM</code> of 1/0 flags, or <code>COUNT_DISTINCT member_cin</code> for received. Verification scorecards (<code>eligible</code>, <code>not_eligible</code>, <code>pending</code>) should use those flags, or <code>verification_status</code>. Members who never made the outreach-ready list stay on the view as received, with a blank <code>verification_status</code>, so a chart of verification status by sourcing month shows only eligible, not eligible, and pending. Do not mix this grain with <code>VW_Sourcing_Funnel</code> rates in the same chart.</p></div>
+    <div class="detail-row"><h2>Business definition</h2><p>Connect only to <code>VW_Sourcing_Members</code>. Filter <code>sourcing_month</code> and <code>county</code>. Scorecards: <code>SUM</code> of 1/0 flags, or <code>COUNT_DISTINCT member_cin</code> for received. Verification scorecards (<code>eligible</code>, <code>not_eligible</code>, <code>pending</code>) should use those flags, or <code>verification_status</code>. Members who never made the outreach-ready list stay on the view as received, with a blank <code>verification_status</code>. A chart of verification status by sourcing month must exclude blank <code>verification_status</code> so it counts only Yes, No, and pending blanks from the Eligibility Verification tab. Do not mix this grain with <code>VW_Sourcing_Funnel</code> rates in the same chart.</p></div>
     <div class="detail-row terms"><h2>Terms used on this page</h2><ul><li><strong>Looker Studio</strong>: Google&#x27;s dashboard tool. The sourcing dashboards are built there.</li></ul><p><a href="../glossary.html">Full glossary</a></p></div>
     <details class="technical-details">
       <summary>Technical details (for analysts)</summary>
@@ -52,7 +52,7 @@
       <p class="footer-brand">Vayu Health Git Data Hub</p>
       
     <p class="banner">
-      Website built <time datetime="2026-12-22T23:33:09Z">22 Dec 2026, 23:33 UTC</time>.
+      Website built <time datetime="2026-12-23T03:11:33Z">23 Dec 2026, 03:11 UTC</time>.
       This is when the site was generated. It is not the effective date of a definition.
       An effective date is shown on an entry only when the source document states one.
     </p>

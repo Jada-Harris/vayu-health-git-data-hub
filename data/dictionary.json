@@ -1,8 +1,8 @@
 {
   "meta": {
-    "built_at": "2026-12-22T23:33:09Z",
-    "built_at_display": "22 Dec 2026, 23:33 UTC",
-    "built_at_date": "December 22, 2026",
+    "built_at": "2026-12-23T03:11:33Z",
+    "built_at_display": "23 Dec 2026, 03:11 UTC",
+    "built_at_date": "December 23, 2026",
     "published_entries": 1213,
     "source_file_count": 11
   },
@@ -6632,13 +6632,13 @@
           "source_file": "docs/metric_definitions.md"
         },
         {
-          "entry_id": "metric-definitions.confirmed-glycemic-pathway-member-month.vw-member-pathway-month",
-          "name": "VW_Member_Pathway_Month",
+          "entry_id": "metric-definitions.confirmed-glycemic-pathway-member-month.stg-member-pathway-monthly",
+          "name": "STG_Member_Pathway_Monthly",
           "source_file": "docs/metric_definitions.md"
         },
         {
-          "entry_id": "metric-definitions.confirmed-glycemic-pathway-member-month.stg-member-pathway-monthly",
-          "name": "STG_Member_Pathway_Monthly",
+          "entry_id": "metric-definitions.confirmed-glycemic-pathway-member-month.vw-member-pathway-month",
+          "name": "VW_Member_Pathway_Month",
           "source_file": "docs/metric_definitions.md"
         },
         {
@@ -30906,8 +30906,8 @@
       "topic": "VW_Sourcing_Members",
       "entry_type": "field",
       "entry_type_label": "Field",
-      "definition": "Verification state from Verified Eligible?. `pending` is a blank cell for a member on the outreach-ready list. Members who never made that list keep a blank status so they do not appear on the verification-status chart. `unmapped` rows are not counted as eligible, not eligible, or pending; review them before trusting scorecards.\n\nAllowed values / units: `eligible`, `not_eligible`, `pending`, `unmapped`\n\nBlank means: Blank when the member was not on the outreach-ready list and Verified Eligible? is empty.\n\nExample: eligible",
-      "definition_html": "<p>Verification state from Verified Eligible?. <code>pending</code> is a blank cell for a member on the outreach-ready list. Members who never made that list keep a blank status so they do not appear on the verification-status chart. <code>unmapped</code> rows are not counted as eligible, not eligible, or pending; review them before trusting scorecards.\n\nAllowed values / units: <code>eligible</code>, <code>not_eligible</code>, <code>pending</code>, <code>unmapped</code>\n\nBlank means: Blank when the member was not on the outreach-ready list and Verified Eligible? is empty.\n\nExample: eligible</p>",
+      "definition": "Verification state from Verified Eligible? on the Eligibility Verification tab. Yes = `eligible`, No = `not_eligible`, blank on that tab = `pending`. Members who never made the outreach-ready list keep a blank status and must be excluded from the verification-status chart. `unmapped` rows are not counted as eligible, not eligible, or pending; review them before trusting scorecards.\n\nAllowed values / units: `eligible`, `not_eligible`, `pending`, `unmapped`\n\nBlank means: Blank when the member was not on the outreach-ready list and Verified Eligible? is empty.\n\nExample: eligible",
+      "definition_html": "<p>Verification state from Verified Eligible? on the Eligibility Verification tab. Yes = <code>eligible</code>, No = <code>not_eligible</code>, blank on that tab = <code>pending</code>. Members who never made the outreach-ready list keep a blank status and must be excluded from the verification-status chart. <code>unmapped</code> rows are not counted as eligible, not eligible, or pending; review them before trusting scorecards.\n\nAllowed values / units: <code>eligible</code>, <code>not_eligible</code>, <code>pending</code>, <code>unmapped</code>\n\nBlank means: Blank when the member was not on the outreach-ready list and Verified Eligible? is empty.\n\nExample: eligible</p>",
       "formula": "",
       "numerator": "",
       "denominator": "",
@@ -30918,7 +30918,7 @@
       "source_object": "Derived on this view",
       "tableau": "",
       "summary": "",
-      "plain_definition": "Verification state from Verified Eligible?. pending is a blank cell for a member on the outreach-ready list. Members who never made that list keep a blank status so they do not appear on the verification-status chart. unmapped rows are not counted as eligible, not eligible, or pending; review them before trusting scorecards. Allowed values / units: eligible, not_eligible, pending, unmapped Blank means: Blank when the member was not on the outreach-ready list and Verified Eligible? is empty. Example: eligible",
+      "plain_definition": "Verification state from Verified Eligible? on the Eligibility Verification tab. Yes = eligible, No = not_eligible, blank on that tab = pending. Members who never made the outreach-ready list keep a blank status and must be excluded from the verification-status chart. unmapped rows are not counted as eligible, not eligible, or pending; review them before trusting scorecards. Allowed values / units: eligible, not_eligible, pending, unmapped Blank means: Blank when the member was not on the outreach-ready list and Verified Eligible? is empty. Example: eligible",
       "subject_area": "Sourcing and eligibility",
       "audience": "technical",
       "technical_notes": "Type: STRING",
@@ -30942,7 +30942,7 @@
         "effective_date"
       ],
       "provenance": "documented",
-      "search_text": "verification_status\nSourcing file dashboard (VayuHealth_Sourcing_Data)\nVW_Sourcing_Members\nField\nVerification state from Verified Eligible?. `pending` is a blank cell for a member on the outreach-ready list. Members who never made that list keep a blank status so they do not appear on the verification-status chart. `unmapped` rows are not counted as eligible, not eligible, or pending; review them before trusting scorecards.\n\nAllowed values / units: `eligible`, `not_eligible`, `pending`, `unmapped`\n\nBlank means: Blank when the member was not on the outreach-ready list and Verified Eligible? is empty.\n\nExample: eligible\nDerived on this view\nType: STRING\ndocs/data_dictionary.md\nVW_Sourcing_Members"
+      "search_text": "verification_status\nSourcing file dashboard (VayuHealth_Sourcing_Data)\nVW_Sourcing_Members\nField\nVerification state from Verified Eligible? on the Eligibility Verification tab. Yes = `eligible`, No = `not_eligible`, blank on that tab = `pending`. Members who never made the outreach-ready list keep a blank status and must be excluded from the verification-status chart. `unmapped` rows are not counted as eligible, not eligible, or pending; review them before trusting scorecards.\n\nAllowed values / units: `eligible`, `not_eligible`, `pending`, `unmapped`\n\nBlank means: Blank when the member was not on the outreach-ready list and Verified Eligible? is empty.\n\nExample: eligible\nDerived on this view\nType: STRING\ndocs/data_dictionary.md\nVW_Sourcing_Members"
     },
     {
       "entry_id": "metric-definitions.overview",
@@ -58540,8 +58540,8 @@
       "topic": "Looker Studio",
       "entry_type": "rule",
       "entry_type_label": "Rule",
-      "definition": "Connect only to `VW_Sourcing_Members`. Filter `sourcing_month` and `county`. Scorecards: `SUM` of 1/0 flags, or `COUNT_DISTINCT member_cin` for received. Verification scorecards (`eligible`, `not_eligible`, `pending`) should use those flags, or `verification_status`. Members who never made the outreach-ready list stay on the view as received, with a blank `verification_status`, so a chart of verification status by sourcing month shows only eligible, not eligible, and pending. Do not mix this grain with `VW_Sourcing_Funnel` rates in the same chart.",
-      "definition_html": "<p>Connect only to <code>VW_Sourcing_Members</code>. Filter <code>sourcing_month</code> and <code>county</code>. Scorecards: <code>SUM</code> of 1/0 flags, or <code>COUNT_DISTINCT member_cin</code> for received. Verification scorecards (<code>eligible</code>, <code>not_eligible</code>, <code>pending</code>) should use those flags, or <code>verification_status</code>. Members who never made the outreach-ready list stay on the view as received, with a blank <code>verification_status</code>, so a chart of verification status by sourcing month shows only eligible, not eligible, and pending. Do not mix this grain with <code>VW_Sourcing_Funnel</code> rates in the same chart.</p>",
+      "definition": "Connect only to `VW_Sourcing_Members`. Filter `sourcing_month` and `county`. Scorecards: `SUM` of 1/0 flags, or `COUNT_DISTINCT member_cin` for received. Verification scorecards (`eligible`, `not_eligible`, `pending`) should use those flags, or `verification_status`. Members who never made the outreach-ready list stay on the view as received, with a blank `verification_status`. A chart of verification status by sourcing month must exclude blank `verification_status` so it counts only Yes, No, and pending blanks from the Eligibility Verification tab. Do not mix this grain with `VW_Sourcing_Funnel` rates in the same chart.",
+      "definition_html": "<p>Connect only to <code>VW_Sourcing_Members</code>. Filter <code>sourcing_month</code> and <code>county</code>. Scorecards: <code>SUM</code> of 1/0 flags, or <code>COUNT_DISTINCT member_cin</code> for received. Verification scorecards (<code>eligible</code>, <code>not_eligible</code>, <code>pending</code>) should use those flags, or <code>verification_status</code>. Members who never made the outreach-ready list stay on the view as received, with a blank <code>verification_status</code>. A chart of verification status by sourcing month must exclude blank <code>verification_status</code> so it counts only Yes, No, and pending blanks from the Eligibility Verification tab. Do not mix this grain with <code>VW_Sourcing_Funnel</code> rates in the same chart.</p>",
       "formula": "",
       "numerator": "",
       "denominator": "",
@@ -58552,7 +58552,7 @@
       "source_object": "",
       "tableau": "",
       "summary": "",
-      "plain_definition": "Connect only to VW_Sourcing_Members. Filter sourcing_month and county. Scorecards: SUM of 1/0 flags, or COUNT_DISTINCT member_cin for received. Verification scorecards (eligible, not_eligible, pending) should use those flags, or verification_status. Members who never made the outreach-ready list stay on the view as received, with a blank verification_status, so a chart of verification status by sourcing month shows only eligible, not eligible, and pending. Do not mix this grain with VW_Sourcing_Funnel rates in the same chart.",
+      "plain_definition": "Connect only to VW_Sourcing_Members. Filter sourcing_month and county. Scorecards: SUM of 1/0 flags, or COUNT_DISTINCT member_cin for received. Verification scorecards (eligible, not_eligible, pending) should use those flags, or verification_status. Members who never made the outreach-ready list stay on the view as received, with a blank verification_status. A chart of verification status by sourcing month must exclude blank verification_status so it counts only Yes, No, and pending blanks from the Eligibility Verification tab. Do not mix this grain with VW_Sourcing_Funnel rates in the same chart.",
       "subject_area": "Sourcing and eligibility",
       "audience": "technical",
       "technical_notes": "",
@@ -58579,7 +58579,7 @@
         "effective_date"
       ],
       "provenance": "documented",
-      "search_text": "Looker Studio\nI. Sourcing members reporting view\nLooker Studio\nRule\nConnect only to `VW_Sourcing_Members`. Filter `sourcing_month` and `county`. Scorecards: `SUM` of 1/0 flags, or `COUNT_DISTINCT member_cin` for received. Verification scorecards (`eligible`, `not_eligible`, `pending`) should use those flags, or `verification_status`. Members who never made the outreach-ready list stay on the view as received, with a blank `verification_status`, so a chart of verification status by sourcing month shows only eligible, not eligible, and pending. Do not mix this grain with `VW_Sourcing_Funnel` rates in the same chart.\ndocs/sourcing_history.md\nLooker Studio"
+      "search_text": "Looker Studio\nI. Sourcing members reporting view\nLooker Studio\nRule\nConnect only to `VW_Sourcing_Members`. Filter `sourcing_month` and `county`. Scorecards: `SUM` of 1/0 flags, or `COUNT_DISTINCT member_cin` for received. Verification scorecards (`eligible`, `not_eligible`, `pending`) should use those flags, or `verification_status`. Members who never made the outreach-ready list stay on the view as received, with a blank `verification_status`. A chart of verification status by sourcing month must exclude blank `verification_status` so it counts only Yes, No, and pending blanks from the Eligibility Verification tab. Do not mix this grain with `VW_Sourcing_Funnel` rates in the same chart.\ndocs/sourcing_history.md\nLooker Studio"
     },
     {
       "entry_id": "sourcing-history.validation",
@@ -58609,7 +58609,7 @@
       "draft": false,
       "effective_date": "",
       "source_file": "docs/sourcing_history.md",
-      "source_line": 428,
+      "source_line": 429,
       "source_heading": "Validation",
       "review_flags": [],
       "review_notes": [],
